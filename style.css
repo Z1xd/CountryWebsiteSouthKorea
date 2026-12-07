@@ -14,3 +14,15 @@ a {
 nav a:hover {
   border-bottom: 2px solid black;
 }
+.container{
+  display:flex;
+}
+#left{
+  flex:10px 00;
+}
+#center{
+  flex:1;
+}
+#right{
+  flex:1;
+}
