@@ -26,5 +26,10 @@ nav a:hover {
 #right{
   flex:1;
 }
-
- 
+h1 {
+  color: black;
+  text-align: center;
+}
+p{
+  text-align: center;
+}
