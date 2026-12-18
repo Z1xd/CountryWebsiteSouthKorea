@@ -1,21 +1,207 @@
+
+<!DOCTYPE html>
 <html>
-  <head>
-    <title>Music Culture</title>
-    <link href="style.css" rel="stylesheet" type="text/css" />
-    <script src="script.js"></script>
+<head>
+    <title>Korean Music</title>
+
     <style>
-         body{
-       background-color: rgba(159, 255, 247, 0.267);
-       }
- </style>
-  </head>
-  <body>
-<nav>
-      <a href="index.html">Homepage</a>
-      <a href="food.html">Food</a>
-      <a href="music.html">K-Pop</a>
-      <a href="event.html">Festivals</a>
-    </nav>
-    <div class="banner">
-      <h1>Music</h1>
+body{
+     margin: 0;
+     font-family: Arial;
+    background-color: rgba(66, 180, 224, 0.822);
+        }
+        body {
+            margin: 0;
+            font-family: Arial;
+            background-color: #171525;
+            color: white;
+        }
+        .navbar {
+            background-color: #ff7070;
+            height: 45px;
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+        }
+
+        .navbar a {
+            color: black;
+            text-decoration: none;
+            font-size: 16px;
+            border-bottom: 2px solid transparent;
+            padding-bottom: 5px;
+        }
+
+        .navbar a:hover {
+            border-bottom: 2px solid black;
+        }
+        .header {
+            background-color: #29213e;
+            text-align: center;
+            padding: 60px;
+        }
+
+        .header h1 {
+            font-size: 55px;
+            color: #ff80ab;
+        }
+
+        .header p {
+            font-size: 20px;
+        }
+        .kpop {
+            text-align: center;
+            padding: 40px;
+        }
+
+        .kpop-container {
+            text-align: center;
+        }
+
+        .group-box {
+            display: inline-block;
+            background-color: #29213e;
+            width: 220px;
+            margin: 15px;
+            padding: 15px;
+            vertical-align: top;
+        }
+
+        .group-box img {
+            width: 170px;
+            height: 130px;
+            object-fit: cover;
+            transition: 0.3s;
+        }
+
+        .group-box img:hover {
+            transform: scale(1.1);
+            cursor: pointer;
+        }
+
+        .group-box h2 {
+            color: #ff80ab;
+        }
+
+        .group-box p {
+            font-size: 15px;
+            line-height: 1.5;
+        }
+        .traditional {
+            background-color: #29213e;
+            text-align: center;
+            padding: 40px;
+        }
+
+        .traditional img {
+            width: 220px;
+            height: 150px;
+            object-fit: cover;
+            transition: 0.3s;
+        }
+
+        .traditional img:hover {
+            transform: scale(1.1);
+        }
+        .genres {
+            text-align: center;
+            padding: 40px;
+        }
+
+        .genres h2 {
+            color: #ff80ab;
+        }
+
+    </style>
+</head>
+
+<body>
+    <div class="navbar">
+        <a href="index.html">Homepage</a>
+        <a href="food.html">Food</a>
+        <a href="kpop.html">K-Pop</a>
+        <a href="festivals.html">Festivals</a>
     </div>
+    <div class="header">
+
+        <h1>KOREAN MUSIC</h1>
+
+        <p>Discover the sounds of South Korea</p>
+
+    </div>
+    <div class="kpop">
+
+        <h1>The World of K-Pop</h1>
+
+        <p>
+            K-Pop, also known as Korean Pop, is a popular music
+            genre that started in South Korea. It is famous for
+            catchy songs, dancing, colorful music videos, and
+            talented performers.
+        </p>
+
+        <div class="kpop-container">
+
+            <div class="group-box">
+                <img src="https://images.unsplash.com/photo-1501386761578-eac5c94b800a">
+                <h2>BTS</h2>
+                <p>BTS is a famous South Korean boy band known around the world for their music and performances.</p>
+            </div>
+
+            <div class="group-box">
+                <img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30">
+                <h2>BLACKPINK</h2>
+                <p>BLACKPINK is a popular girl group known for their energetic music, fashion, and performances.</p>
+            </div>
+
+            <div class="group-box">
+                <img src="https://images.unsplash.com/photo-1506157786151-b8491531f063">
+                <h2>Stray Kids</h2>
+                <p>Stray Kids is a South Korean boy group known for their powerful songs and unique style.</p>
+            </div>
+
+        </div>
+
+    </div>
+    <div class="traditional">
+
+        <h1>Traditional Korean Music</h1>
+
+        <img src="https://images.unsplash.com/photo-1514525253161-7a46d19cd819">
+
+        <p>
+            Traditional Korean music is called Gugak.
+            It includes traditional instruments, singing,
+            and performances that have been part of Korean
+            culture for hundreds of years.
+        </p>
+
+        <h2>Traditional Instruments</h2>
+
+        <p>
+            Some traditional Korean instruments include
+            the Gayageum, a string instrument, and the
+            Janggu, a traditional drum.
+        </p>
+
+    </div>
+    <div class="genres">
+
+        <h1>Popular Korean Music Genres</h1>
+
+        <h2>K-Pop</h2>
+        <p>Modern Korean pop music with singing and dancing.</p>
+
+        <h2>K-Hip Hop</h2>
+        <p>Korean hip hop music with rap and creative beats.</p>
+
+        <h2>K-R&B</h2>
+        <p>Korean rhythm and blues music with smooth vocals.</p>
+
+        <h2>Traditional Music</h2>
+        <p>Music that represents Korea's history and traditions.</p>
+
+    </div>
+
+</body>
+</html>

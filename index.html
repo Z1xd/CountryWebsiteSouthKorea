@@ -1,23 +1,149 @@
 <html>
-  <head>
+<head>
     <title>South Korea</title>
-    <link href="style.css" rel="stylesheet" type="text/css" />
-    <script src="script.js"></script>
+
     <style>
-         body{
-       background-color: rgb(255, 79, 79, 0.822);
-       }
- </style>
-  </head>
-  <body>
-<nav>
-      <a href="index.html">Homepage</a>
-      <a href="food.html">Food</a>
-      <a href="music.html">K-Pop</a>
-      <a href="event.html">Festivals</a>
-    </nav>
-    <div class="banner">
-      <h1>South Korea</h1>
+
+body{
+     margin: 0;
+     font-family: Arial;
+    background-color: rgb(255, 79, 79, 0.822);
+        }
+        .navbar{
+            background-color: #222;
+            padding: 20px;
+            text-align: center;
+        }
+
+        .navbar a{
+            color: white;
+            text-decoration: none;
+            margin: 20px;
+            font-size: 18px;
+        }
+        .header {
+            height: 500px;
+            text-align: center;
+        }
+
+        .header img {
+            width: 100%;
+            height: 500px;
+            object-fit: cover;
+        }
+
+        .header-text {
+            position: relative;
+            margin-top: -330px;
+            color: white;
+            font-size: 35px;
+        }
+        .about {
+            padding: 50px;
+            text-align: center;
+        }
+
+        .about p {
+            font-size: 18px;
+            line-height: 1.6;
+        }
+        .places {
+            padding: 40px;
+            text-align: center;
+        }
+
+        .place-box {
+            display: inline-block;
+            width: 280px;
+            background-color: white;
+            margin: 15px;
+            padding: 15px;
+        }
+
+        .place-box img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+        }
+        .culture {
+            padding: 50px;
+            text-align: center;
+        }
+
+        .culture img {
+            width: 300px;
+            height: 200px;
+            object-fit: cover;
+        }
+    </style>
+</head>
+
+<body>
+
+  
+<div class="navbar">
+    <a href="index.html">Homepage</a>
+    <a href="food.html">Food</a>
+    <a href="kpop.html">K-Pop</a>
+    <a href="festivals.html">Festivals</a>
+</div>
+
+    <div class="header" id="home">
+        <img src="https://images.unsplash.com/photo-1538485399081-7191377e8241">
+
+        <div class="header-text">
+            <h1>SOUTH KOREA</h1>
+            <p>Discover the beauty of Korea</p>
+        </div>
     </div>
-    <img src="https://www.newmarketholidays.co.uk/media/otyng1mb/adobestock_333446294-seoul-tower-south-korea.jpg" style="width:700px;">
-    <p>The most famous places to visit when going to South Korea would be Seoul. Seoul has the most vibrent places at night which would be the Seoul tower.</p>
+    <div class="about" id="about">
+        <h1>About South Korea</h1>
+
+        <p>
+            South Korea is a country in East Asia known for its
+            beautiful landscapes, modern cities, delicious food,
+            and rich history. Its capital city is Seoul.
+            South Korea is also famous for K-pop, Korean dramas,
+            technology, and traditional culture.
+            The most famous place to visit when going to South Korea would be the capital city Seoul. Seoul has the most vibrant places at night which would be the Seoul tower. The country I chose is South Korea. South Korea is located in East Asia, on the southern part of the Korean Peninsula. It is next to North Korea and surrounded by the Yellow Sea and the Sea of Japan. South Korea is special because of its rich culture, delicious food, K-pop music, Korean dramas, and advanced technology. It is also known for its beautiful mountains, historic palaces, and modern cities like Seoul and its vibrant festivals and how they become more beautiful at night.
+        </p>
+    </div>
+    <div class="places" id="places">
+        <h1>Popular Places to Visit</h1>
+
+        <div class="place-box">
+            <img src="https://images.unsplash.com/photo-1546874177-9e664107314e">
+            <h2>Seoul</h2>
+            <p>Seoul is the capital of South Korea. It is famous
+            for shopping, skyscrapers, and historical palaces.</p>
+        </div>
+
+        <div class="place-box">
+            <img src="https://images.unsplash.com/photo-1534274988757-a28bf1a57c17">
+            <h2>Busan</h2>
+            <p>Busan is a beautiful coastal city known for
+            its beaches, seafood, and ocean views.</p>
+        </div>
+
+        <div class="place-box">
+            <img src="https://images.unsplash.com/photo-1517154421773-0529f29ea451">
+            <h2>Jeju Island</h2>
+            <p>Jeju Island is known for its natural beauty,
+            mountains, waterfalls, and beaches.</p>
+        </div>
+
+    </div>
+    <div class="culture" id="culture">
+        <h1>Korean Culture</h1>
+
+        <img src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e">
+
+        <p>
+            Korean culture combines traditional customs with
+            modern entertainment. South Korea is famous for
+            K-pop, K-dramas, traditional clothing called Hanbok,
+            and celebrations such as Lunar New Year.
+        </p>
+    </div>
+</body>
+</html>
